@@ -4,7 +4,7 @@
     "description": "Superuser"
   },
   "POSTGRES_PASSWORD": {
-    "value": "hoppscotch2026",
+    "value": "${{secret(32)}}",
     "description": "Superuser password"
   },
   "POSTGRES_DB": {

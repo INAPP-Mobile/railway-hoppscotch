@@ -5,7 +5,7 @@
     "isOptional": false
   },
   "POSTGRES_PASSWORD": {
-    "defaultValue": "hoppscotch2026",
+    "defaultValue": "${{secret(32)}}",
     "description": "Superuser password",
     "isOptional": false
   },
