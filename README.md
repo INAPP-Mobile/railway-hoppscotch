@@ -4,6 +4,10 @@
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/hoppscotch)
 
+![Hoppscotch API client](assets/screenshot.png)
+
+*Screenshot from the upstream Hoppscotch project.*
+
 [![GitHub Repo](https://img.shields.io/badge/GitHub-INAPP--Mobile%2Frailway--hoppscotch-181717?style=flat-square&logo=github)](https://github.com/INAPP-Mobile/railway-hoppscotch)
 [![Hoppscotch](https://img.shields.io/badge/Hoppscotch-79.7K%E2%98%85-3ab795?style=flat-square)](https://github.com/hoppscotch/hoppscotch)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://github.com/hoppscotch/hoppscotch/blob/main/LICENSE)
